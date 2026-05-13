@@ -1,9 +1,9 @@
 {
-  "name": "test",
-  "short_name": "test",
+  "name": "WebGAL",
+  "short_name": "WebGAL",
   "start_url": ".",
   "display": "fullscreen",
-  "description": "",
+  "description": "WebGAL DEMO",
   "dir": "auto",
   "orientation": "landscape",
   "icons": [

@@ -1,5 +1,6 @@
 Game_name:test;
 Game_key:7cfddb6400bfa58;
-Title_img:bg.jpg;
+Title_img:bg.png;
 Title_bgm:none.mp3;
 Textbox_theme:imss;
+Default_Language:zh_CN;

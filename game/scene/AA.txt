@@ -7,6 +7,11 @@ changeFigure:夏培肃.png -right -transform={"scale":{"x":0.3,"y":0.3},"positio
 导师选了吗？
 华小科:……还没。
 她点了点头，从口袋里拿出一个本子，写下一行字，撕下来递给你。
+changeFigure:none -left -next;
+changeFigure:main.png -left -transform={"scale":{"x":0.3,"y":0.3},"position":{"x":-580,"y":-100}};;
+changeFigure:none -right -next;
+changeFigure:夏培肃.png -right -transform={"scale":{"x":0.3,"y":0.3},"position":{"x":400,"y":100}};;
+changeBg:夏培肃手写.png -next;
 夏培肃（107机，中国计算机教育奠基）
 changeBg:夏培肃对谈.jpg -next;
 changeFigure:none -left -next;
