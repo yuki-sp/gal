@@ -1,6 +1,9 @@
-intro:你吃拼好饭毒死了|穿越成计算机专业的大二学生华小科|你在"你能做的岂止如此"大学|开启了大学的第一天|虽然校园里充满生气|不过你还是很迷茫 -animation=revealAnimation -delayTime=3000;
+bgm:1.樱之诗   夢の歩みを見上げて(Av114685240150989,P1).mp3 -enter=3000;
+
+intro:你上一世碌碌无为|一次见义勇为救人被卡车撞死了|穿越成计算机专业的大二学生华小科|于是，你在华中科技大学|开启了大学的第一天|虽然校园里充满生气|不过你还是很迷茫 -animation=revealAnimation -delayTime=3000;
 changeBg:bg.png -next
-changeFigure:main.png -left -transform={"scale":{"x":0.3,"y":0.3},"position":{"x":-280,"y":100}};;
+changeFigure:6.png -left -transform={"scale":{"x":0.3,"y":0.3},"position":{"x":-280,"y":100}};;
 华小科:（我怎样才能利用所学的专业推动社会的发展和进步，不虚度这一生呢）
+changeFigure:4.png -left -transform={"scale":{"x":0.3,"y":0.3},"position":{"x":-280,"y":100}} -next;;
 走着走着突然被石头绊了摔了一跤，此时一个人走到你面前
 choose:邂逅前辈:A.txt|被稳稳地接住:B.txt;

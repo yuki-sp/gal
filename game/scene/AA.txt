@@ -1,5 +1,6 @@
 changeFigure:夏培肃.png -right -transform={"scale":{"x":0.3,"y":0.3},"position":{"x":0,"y":100}};;
-?:摔疼了吗？声音平静，不辨喜怒。
+?:摔疼了吗？她的声音很平静。
+changeFigure:6.png -left -transform={"scale":{"x":0.3,"y":0.3},"position":{"x":-280,"y":100}} -next;;
 华小科:还好……
 ?:计算机学院的？她扫了一眼你散落的课本。
 华小科:嗯。你怎么知道？
@@ -10,12 +11,13 @@ changeFigure:夏培肃.png -right -transform={"scale":{"x":0.3,"y":0.3},"positio
 changeFigure:none -left -next;
 changeFigure:main.png -left -transform={"scale":{"x":0.3,"y":0.3},"position":{"x":-580,"y":-100}};;
 changeFigure:none -right -next;
-changeFigure:夏培肃.png -right -transform={"scale":{"x":0.3,"y":0.3},"position":{"x":400,"y":100}};;
+changeFigure:夏培肃1.png -right -transform={"scale":{"x":0.3,"y":0.3},"position":{"x":400,"y":100}};;
 changeBg:夏培肃手写.png -next;
 夏培肃（107机，中国计算机教育奠基）
 changeBg:夏培肃对谈.jpg -next;
 changeFigure:none -left -next;
 changeFigure:none -right -next;
+bgm:5.樱之刻  夢水の調べ(Av114685240150989,P5).mp3 -enter=3000;
 301室。台灯亮着。华小科坐在夏培肃对面，面前摊着一份作业。
 华小科:夏老师，您布置的作业……我不知道怎么写。
 夏培肃:说。
@@ -42,6 +44,8 @@ changeFigure:none -right -next;
 华小科:七个？
 夏培肃:刻钢板刻的。那时候没有打字机，没有电脑，每个字都是手工刻的。刻错一个字?整页重来。
 所以，你的作业，就从“为什么一个标点符号都不能错”开始写。
-changeBg:none -next;
-:（毕业后，华小科成为了一名严谨的系统架构师。他在每一行代码的注释里，都会郑重地署上日期。他依然记得那个难忘的夜晚，连标点符号，也再也没写错过。
-end;
+bgm:none -enter=3000;
+changeBg:none;
+playVideo:标点符号.mp4 -skipOff;
+:end;
+changeScene:group.txt

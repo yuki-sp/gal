@@ -1,12 +1,16 @@
 :你回头，看到一个身影
 changeFigure:OIP-C.png -next -right -transform={"scale":{"x":0.3,"y":0.3},"position":{"x":200,"y":100}};;;
+bgm:33.Crystal Garden(Av16700627,P33).mp3 -enter=3000;
 她微笑着，带着一种“我早就预判了你的预判”的从容。
 changeBg:bg2.png -next;
+changeFigure:6.png -left -transform={"scale":{"x":0.3,"y":0.3},"position":{"x":-280,"y":100}} -next;;
 你们在一间充满现代感的研讨室里坐下，四周是环绕的显示屏。
 华小科:学姐，计算机专业在新中国成立77年里，到底发挥了什么作用？
 ChatGPT:你知道我最大的特点是什么吗？
 华小科:全面?
 ChatGPT:对。全面。自然语言、代码生成、数据分析——我什么都会一点。计算机专业也一样。
+changeFigure:none -left -next;
+changeFigure:none -right -next;
 changeBg:bg2_1.png -next;
 :她轻轻一挥手，第一台显示器亮起。
 ChatGPT:1956年，计算机被列为“四大紧急措施”。聂荣臻元帅说——“计算机是‘大动脉’，它不通，其他都通不了。”
@@ -25,8 +29,17 @@ changeBg:神威太湖之光.png;
 setAnimation:exit -target=bg-main -next;
 ChatGPT:2016年，神威·太湖之光。用它筛药物分子，新药研发从五年缩到五个月。
 changeBg:bg2_3.png -next;
+changeFigure:10.png -left -transform={"scale":{"x":0.3,"y":0.3},"position":{"x":-280,"y":100}};;
+changeFigure:OIP-C.png -next -right -transform={"scale":{"x":0.3,"y":0.3},"position":{"x":200,"y":100}};;;
 华小科:所以计算机不直接做这些事？
 ChatGPT:对。它是加速器——让核物理跑得更快，让金融跑得更快，让医药跑得更快。它是放大器——一个应用程序，可以同时服务几亿人。
 最了不起的事，不是自己了不起。是让别人变得了不起。
-:华小科走出研讨室时，内心无比通透。他明白了，自己不必成为聚光灯下的主角，但可以成为那个为所有主角提供舞台的人。这或许，就是计算机专业最大的浪漫。
-end;
+wait:1;
+bgm:none -enter=3000;
+changeBg:none -next;
+changeFigure:none -left -next;
+changeFigure:none -right -next;
+playVideo:chatgpt.mp4 -skipOff;
+:end;
+
+changeScene:group.txt
